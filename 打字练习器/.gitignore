@@ -1,0 +1,24 @@
+# Python / 本地运行环境
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 本机数据、存档和临时工作文件
+data/
+.work/
+.tools/
+*.db
+*.sqlite
+*.sqlite3
+
+# 用户提供的本地参考素材（体积较大，不是运行依赖）
+素材*.mp4
+素材*.jpg
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
